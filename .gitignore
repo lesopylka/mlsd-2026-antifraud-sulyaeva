@@ -2,5 +2,6 @@
 __pycache__/
 .pytest_cache/
 *.pyc
-data/orders.csv
+month*.csv
+quick/
 .DS_Store
