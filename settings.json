@@ -1,0 +1,25 @@
+{
+  "seed": 2026,
+  "orders": 200000,
+  "target": 0.005,
+  "label_days": 7,
+  "limit": 3000,
+  "miss": 8000,
+  "false_alarm": 150,
+  "bootstrap": 2000,
+  "p95_ms": 100,
+  "window": 1000,
+  "error_rate": 0.01,
+  "timeout_ms": 20,
+  "periods": {
+    "train": [0,30,30],
+    "calibration": [30,39,46],
+    "validation": [39,60,60],
+    "test": [60,90,97],
+    "replay": [90,120,127],
+    "refit": [0,60,120],
+    "recalibration": [90,99,106],
+    "retune": [99,120,120],
+    "gate": [120,150,157]
+  }
+}
